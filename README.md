@@ -1,3 +1,5 @@
+> **Il progetto continua in / This project continues in: [Advanced Comics Converter](https://github.com/fconidi/Advanced-Comics-Converter)** — Linux (.deb) e/and Windows. Questo repository è archiviato / This repository is archived.
+
 # AllCbrztoPdf
 Convert CBR/CBZ to PDF
 
